@@ -7,7 +7,7 @@
 <br/>
 
 ![Education](https://img.shields.io/badge/B.Tech-Computer%20Science-6D28D9?style=for-the-badge&logo=googlescholar&logoColor=white)
-![CGPA](https://img.shields.io/badge/CGPA-8.31%2F10-7C3AED?style=for-the-badge)
+![CGPA](https://img.shields.io/badge/CGPA-8.42%2F10-7C3AED?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-8B5CF6?style=for-the-badge&logo=mapbox&logoColor=white)
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/RuchithPraharshaBandaru)
