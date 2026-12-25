@@ -20,7 +20,7 @@
 
 ---
 
-### 🧠 About Me
+###  About Me
 
 I'm a Computer Science undergraduate at **IIIT Sri City**, focused on building **scalable full-stack systems** and **AI/ML-powered products**. My work spans multi-tenant marketplace platforms, hybrid AI recommendation engines, and LLM-driven automation systems — engineered with a product mindset that prioritizes performance, reliability, and real-world impact.
 
@@ -36,7 +36,7 @@ Open To:
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Languages**
 ![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![C++](https://skillicons.dev/icons?i=cpp) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![SQL](https://skillicons.dev/icons?i=mysql)
@@ -52,7 +52,7 @@ Open To:
 
 ---
 
-### 🤖 AI / ML Expertise
+###  AI / ML Expertise
 
 | Domain | Proficiency | Details |
 |---|---|---|
@@ -66,7 +66,7 @@ Open To:
 
 ---
 
-### 🚀 Featured Projects
+###  Featured Projects
 
 <details>
 <summary><b>🛍️ SustainSwap-SwiftMart — B2B Garment Marketplace</b></summary>
