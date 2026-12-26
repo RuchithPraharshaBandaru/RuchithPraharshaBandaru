@@ -22,7 +22,7 @@
 
 I'm a Computer Science undergraduate building **full-stack systems** and **AI-powered products** with a focus on performance, reliability and explainable results.
 
-**Open to:** Software Engineering Internships · AI/ML Engineering Roles · Full Stack Development · Research Collaborations
+**Open to:** Software Engineering Internships · AI/ML Engineering Roles · Full Stack Development 
 
 ---
 ###  Education
