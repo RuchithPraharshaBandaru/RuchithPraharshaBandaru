@@ -130,22 +130,9 @@ B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
 
 </div>
 
-### 📈 Contribution Activity
 
-<div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
-  <img src="./profile/snake.svg" alt="Contribution graph snake animation" width="100%"/>
-</picture>
-</div>
 
----
 
-### 🎯 Current Focus
-
-- **Learning:** Advanced RAG and agentic AI systems, system design for distributed applications
-- **Building:** Production-grade AI products and scalable full-stack platforms
-- **Exploring:** Multimodal AI, inference optimization and open-source contribution
 
 ---
 
