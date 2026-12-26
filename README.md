@@ -10,135 +10,112 @@
 ![CGPA](https://img.shields.io/badge/CGPA-8.42%2F10-7C3AED?style=for-the-badge)
 ![Location](https://img.shields.io/badge/Location-Hyderabad%2C%20India-8B5CF6?style=for-the-badge&logo=mapbox&logoColor=white)
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-6D28D9?style=for-the-badge&logo=vercel&logoColor=white)](https://github.com/RuchithPraharshaBandaru)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ruchith-praharsha-bandaru)
 [![Email](https://img.shields.io/badge/Email-8B5CF6?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruchithpraharsha.b23@iiits.in)
 [![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RuchithPraharshaBandaru)
-
 
 </div>
 
 ---
 
-###  About Me
+### 📄 Research Publication
 
-I'm a Computer Science undergraduate at **IIIT Sri City**, focused on building **scalable full-stack systems** and **AI/ML-powered products**. My work spans multi-tenant marketplace platforms, hybrid AI recommendation engines, and LLM-driven automation systems — engineered with a product mindset that prioritizes performance, reliability, and real-world impact.
-
-I care deeply about **clean architecture**, **retrieval-augmented generation**, and shipping systems that hold up under scale. I recently had a research paper on audio-in-image steganography accepted at **IEEE CVMI 2026**.
-
-```yaml
-Open To:
-  - Software Engineering Internships
-  - AI/ML Engineering Roles
-  - Full Stack Development Opportunities
-  - Research Collaborations
-```
+**Psychoacoustic Audio-in-Image Steganography via Spatial Latent Embedding**<br/>
+*Accepted at IEEE International Conference on Computer Vision and Machine Intelligence (CVMI 2026)*
 
 ---
 
-###  Tech Stack
+### 👨‍💻 About Me
 
-**Languages**
-![Java](https://skillicons.dev/icons?i=java) ![Python](https://skillicons.dev/icons?i=python) ![C++](https://skillicons.dev/icons?i=cpp) ![JavaScript](https://skillicons.dev/icons?i=javascript) ![SQL](https://skillicons.dev/icons?i=mysql)
+I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), building **full-stack systems** and **AI-powered products**. My work spans a B2B and B2C garment marketplace, a hybrid book recommendation engine and an LLM-driven insurance claim system, with a focus on performance, reliability and explainable results.
 
-**Frontend**
-![React](https://skillicons.dev/icons?i=react) ![HTML5](https://skillicons.dev/icons?i=html) ![CSS3](https://skillicons.dev/icons?i=css) ![Redux](https://skillicons.dev/icons?i=redux)
-
-**Backend & Databases**
-![Node.js](https://skillicons.dev/icons?i=nodejs) ![Express](https://skillicons.dev/icons?i=express) ![MongoDB](https://skillicons.dev/icons?i=mongodb) ![PostgreSQL](https://skillicons.dev/icons?i=postgres) ![MySQL](https://skillicons.dev/icons?i=mysql) ![Firebase](https://skillicons.dev/icons?i=firebase) ![GraphQL](https://skillicons.dev/icons?i=graphql)
-
-**Cloud, DevOps & Tooling**
-![AWS](https://skillicons.dev/icons?i=aws) ![Git](https://skillicons.dev/icons?i=git) ![GitHub](https://skillicons.dev/icons?i=github) ![VSCode](https://skillicons.dev/icons?i=vscode) ![Postman](https://skillicons.dev/icons?i=postman) ![Linux](https://skillicons.dev/icons?i=linux)
+**Open to:** Software Engineering Internships · AI/ML Engineering Roles · Full Stack Development · Research Collaborations
 
 ---
 
-###  AI / ML Expertise
+### 🚀 Featured Projects
 
-| Domain | Proficiency | Details |
-|---|---|---|
-| Large Language Models | ⭐⭐⭐⭐☆ | Prompt engineering, Gemini API integration, LLM-powered explanations |
-| Retrieval-Augmented Generation | ⭐⭐⭐⭐☆ | Context-aware RAG chatbots over policy/document corpora |
-| Multimodal AI | ⭐⭐⭐☆☆ | Vision LLMs + OCR for structured document extraction |
-| Recommendation Systems | ⭐⭐⭐⭐☆ | Hybrid SVD + Transformer content filtering, cold-start modelling |
-| Computer Vision | ⭐⭐⭐☆☆ | ML-powered image verification pipelines |
-| NLP & Semantic Search | ⭐⭐⭐⭐☆ | FastEmbed, FAISS, transformer embeddings |
-| Deep Learning | ⭐⭐⭐☆☆ | Model inference optimization via ONNX Runtime |
+#### 🛍️ SustainSwap-SwiftMart: B2B and B2C Garment Marketplace
+
+[**GitHub**](https://github.com/RuchithPraharshaBandaru/SustainSwap--SwiftMart) · [**Live Demo**](https://sustain-swap-swift-mart.vercel.app)
+
+- Full-stack marketplace with role-based access control for 5 roles, and dashboards for inventory, moderation, orders, analytics and procurement
+- Cut average API latency by **75%** with Redis caching, and optimized MongoDB queries with indexing
+- Secured Stripe payments with idempotent webhooks; BullMQ job queue with automatic retries and exponential backoff
+- Containerized with Docker, with CI/CD on GitHub Actions and **260+ automated tests**
+
+![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-6D28D9?style=flat-square&logo=redis&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-6D28D9?style=flat-square) ![Stripe](https://img.shields.io/badge/Stripe-6D28D9?style=flat-square&logo=stripe&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-6D28D9?style=flat-square&logo=docker&logoColor=white)
+
+#### 📚 StoryNest: AI-Powered Hybrid Book Recommendation Engine
+
+[**GitHub**](https://github.com/RuchithPraharshaBandaru/storynest-book-recommendation-system) · [**Live Demo**](https://storynest-curatedbooks.vercel.app/)
+
+- Microservice-based platform with hybrid recommendations (SVD + Transformer content filtering) across **10,000+ books**
+- 3 search modes: Keyword, Semantic and AI Search, using FastEmbed, FAISS and Google Gemini
+- Ranking pipeline combining 5 user signals, with proxy-user modelling for the cold-start problem
+- LLM-powered explanations; ONNX Runtime, lazy loading and artifact caching reduced runtime memory by **60%+**
+
+![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-6D28D9?style=flat-square&logo=onnx&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-6D28D9?style=flat-square&logo=googlegemini&logoColor=white)
+
+#### 🏥 AutoClaim AI: Insurance Claim Automation System
+
+[**GitHub**](https://github.com/RuchithPraharshaBandaru/AutoClaim-AI-Insurance-Automation-System) · [**Live Demo**](https://autoclaim-ai-insurance-automation-system.vercel.app/)
+
+- Hybrid adjudication engine pairing deterministic rules with Google Gemini, covering **15+ rejection reasons**, co-pays and sub-limits
+- Vision LLM pipeline extracting structured data from prescriptions and invoices, with Zod validation and prompt-injection checks
+- RAG chatbot on MongoDB Atlas Vector Search, returning the top 5 policy clauses with clause-level citations
+- LangGraph review workflow with human approval, LLM fraud detection, Langfuse tracing and an analytics dashboard
+
+![Gemini](https://img.shields.io/badge/Gemini-6D28D9?style=flat-square&logo=googlegemini&logoColor=white) ![LangGraph](https://img.shields.io/badge/LangGraph-6D28D9?style=flat-square&logo=langgraph&logoColor=white) ![Langfuse](https://img.shields.io/badge/Langfuse-6D28D9?style=flat-square) ![MongoDB Atlas](https://img.shields.io/badge/MongoDB%20Atlas-6D28D9?style=flat-square&logo=mongodb&logoColor=white) ![Zod](https://img.shields.io/badge/Zod-6D28D9?style=flat-square&logo=zod&logoColor=white) ![RAG](https://img.shields.io/badge/RAG-6D28D9?style=flat-square)
 
 ---
 
-###  Featured Projects
+### 🛠️ Tech Stack
 
-<details>
-<summary><b>🛍️ SustainSwap-SwiftMart — B2B Garment Marketplace</b></summary>
-<br/>
+**Languages**<br/>
+<img src="https://skillicons.dev/icons?i=java,py,c,cpp,js" alt="Java, Python, C, C++, JavaScript" />
 
-A large-scale full-stack B2B garment marketplace with a multi-tenant architecture supporting five distinct roles: Admin, Seller, User, Industry Buyer, and Manager.
+**Frontend**<br/>
+<img src="https://skillicons.dev/icons?i=react,redux,html,css" alt="React, Redux, HTML5, CSS" />
 
-| Metric | Detail |
+**Backend**<br/>
+<img src="https://skillicons.dev/icons?i=nodejs,express,fastapi,graphql" alt="Node.js, Express, FastAPI, GraphQL" />
+
+**Databases**<br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,redis,firebase" alt="MongoDB, PostgreSQL, MySQL, Redis, Firebase" />
+
+**Cloud, DevOps & Tools**<br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,githubactions,vercel,git,github,vscode,postman,linux,ubuntu" alt="AWS, Docker, GitHub Actions, Vercel, Git, GitHub, VS Code, Postman, Linux, Ubuntu" />
+
+---
+
+### 🤖 AI / ML Expertise
+
+| Domain | Details |
 |---|---|
-| **Stack** | React, Node.js, MongoDB, REST APIs |
-| **Scale** | 5 role-specific dashboards · 10+ product categories |
-| **Performance** | Optimized responsive UI workflows and mobile usability |
-| **Security** | Role-based authentication and authorization |
-| **Impact** | ML-powered image verification reduced invalid listings and manual moderation overhead |
-| **Repository** | [GitHub](https://github.com/RuchithPraharshaBandaru/FDFED_Frontend) · [Live Demo](https://fdfed-frontend.vercel.app/) |
-
-Designed and developed role-specific dashboards and workflows spanning inventory management, product moderation, order processing, analytics, and industry procurement — backed by a built-in support chatbot.
-
-</details>
-
-<details>
-<summary><b>📚 StoryNest — AI-Powered Hybrid Book Recommendation Engine</b></summary>
-<br/>
-
-A microservice-based full-stack AI platform delivering hybrid book recommendations across 10,000+ titles using SVD and Transformer-based content filtering.
-
-| Metric | Detail |
-|---|---|
-| **Stack** | React, Node.js, FastAPI, MongoDB, FastEmbed, FAISS, Gemini |
-| **Scale** | 10,000+ books · 3 search modes (Keyword, Semantic, AI) |
-| **Performance** | 60%+ reduction in runtime memory via ONNX Runtime, lazy loading, artifact caching |
-| **Security** | Proxy-user modelling to safeguard cold-start recommendations |
-| **Impact** | Hybrid ranking pipeline combining 5 user signals for personalized discovery |
-| **Repository** | [GitHub](https://github.com/RuchithPraharshaBandaru/storynest-book-recommendation-system) · [Live Demo](https://storynest-curatedbooks.vercel.app/) |
-
-Combines keyword, semantic, and natural-language search modes with LLM-powered recommendation explanations for transparent, explainable discovery.
-
-</details>
-
-<details>
-<summary><b>🏥 AutoClaim AI — Insurance Claim Automation System</b></summary>
-<br/>
-
-A hybrid AI insurance adjudication engine combining deterministic rules with Google Gemini, cutting claim processing time from ~10 minutes to under 5 seconds.
-
-| Metric | Detail |
-|---|---|
-| **Stack** | Gemini, Vision LLMs, OCR, RAG, Python |
-| **Scale** | Multimodal pipeline for prescriptions and invoices |
-| **Performance** | Claim processing reduced from ~10 min to under 5 sec |
-| **Security** | Deterministic rule layer paired with AI adjudication for auditability |
-| **Impact** | Fraud detection across 4 clinical anomaly categories · 5-metric analytics dashboard |
-| **Repository** | [GitHub](https://github.com/RuchithPraharshaBandaru/AutoClaim-AI-Insurance-Automation-System) · [Live Demo](https://autoclaim-ai-insurance-automation-system.vercel.app/) |
-
-Includes a context-aware RAG chatbot for answering policy queries and explaining claim decisions using live claim context and retrieved policy documents.
-
-</details>
+| Large Language Models | Prompt engineering, Gemini API, LLM-powered explanations, fraud detection |
+| Retrieval-Augmented Generation | Policy chatbot with vector search and clause-level citations |
+| Multimodal AI | Vision LLMs for structured document extraction |
+| Recommendation Systems | Hybrid SVD + Transformer content filtering, cold-start modelling |
+| NLP & Semantic Search | FastEmbed, FAISS, Transformer embeddings |
+| Machine & Deep Learning | Computer Vision, Data Mining, Predictive Modeling, ONNX Runtime |
 
 ---
 
 ### 🏆 Achievements
 
-<div align="center">
+- 🎓 Qualified for **NTSE Stage II**, selected among the top participants from 900,000+ students nationwide
+- 💻 Solved **350+ DSA problems** · **Codeforces peak rating 1360** (Top 24%)
+- 🤝 Participated in **10+ technical events** and led **5+ collaborative software projects**
 
-| Recognition | Details |
-|---|---|
-| 🎓 NTSE Stage II Qualifier | Selected among top participants from 900,000+ students nationwide |
-| 💻 Competitive Programming | Solved 350+ DSA problems · Codeforces peak rating 1360 (Top 24%) |
-| 🤝 Technical Leadership | Participated in 10+ technical events · Led 5+ collaborative software projects |
-| 📄 Research Publication | Accepted at IEEE CVMI 2026 — *Psychoacoustic Audio-in-Image Steganography via Spatial Latent Embedding* |
+---
 
-</div>
+### 🎓 Education
+
+**Indian Institute of Information Technology, Sri City** (2023–2027)<br/>
+B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
+
+**Coursework:** Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks, OOP, Cloud Computing, Machine Learning, Data Mining, Compiler Design, System Design
 
 ---
 
@@ -146,54 +123,29 @@ Includes a context-aware RAG chatbot for answering policy queries and explaining
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=RuchithPraharshaBandaru&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&icon_color=8b5cf6&text_color=c9d1d9" width="48%"/>
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=RuchithPraharshaBandaru&theme=tokyonight&hide_border=true&background=0d1117&ring=8b5cf6&fire=a78bfa&currStreakLabel=a78bfa" width="48%"/>
+<img src="./profile/stats.svg" alt="GitHub stats" width="49%"/>
+<img src="./profile/streak.svg" alt="GitHub streak" width="49%"/>
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=RuchithPraharshaBandaru&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=a78bfa&text_color=c9d1d9" width="48%"/>
-
+<img src="./profile/top-langs.svg" alt="Top languages" width="49%"/>
 
 </div>
-
 
 ### 📈 Contribution Activity
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=RuchithPraharshaBandaru&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=a78bfa&line=8b5cf6&point=c4b5fd" width="100%"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg" />
+  <img src="./profile/snake.svg" alt="Contribution graph snake animation" width="100%"/>
+</picture>
 </div>
 
 ---
 
 ### 🎯 Current Focus
 
-```yaml
-Learning:
-  - Advanced RAG architectures & agentic AI systems
-  - System design for large-scale distributed applications
-
-Building:
-  - Production-grade AI/ML-powered products
-  - Scalable full-stack platforms
-
-Exploring:
-  - Multimodal AI & inference optimization
-  - Open-source contribution opportunities
-
-Open To:
-  - Software Engineering Internships
-  - AI/ML Research Collaborations
-```
-
----
-
-### 📬 Connect With Me
-
-<div align="center">
-
-[![Gmail](https://img.shields.io/badge/Gmail-6D28D9?style=for-the-badge&logo=gmail&logoColor=white)](mailto:ruchithpraharsha.b23@iiits.in)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-7C3AED?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/ruchith-praharsha-bandaru)
-[![GitHub](https://img.shields.io/badge/GitHub-4C1D95?style=for-the-badge&logo=github&logoColor=white)](https://github.com/RuchithPraharshaBandaru)
-
-</div>
+- **Learning:** Advanced RAG and agentic AI systems, system design for distributed applications
+- **Building:** Production-grade AI products and scalable full-stack platforms
+- **Exploring:** Multimodal AI, inference optimization and open-source contribution
 
 ---
 
