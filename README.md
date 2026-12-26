@@ -18,24 +18,32 @@
 
 ---
 
-### 📄 Research Publication
+###  About Me
+
+I'm a Computer Science undergraduate building **full-stack systems** and **AI-powered products** with a focus on performance, reliability and explainable results.
+
+**Open to:** Software Engineering Internships · AI/ML Engineering Roles · Full Stack Development · Research Collaborations
+
+---
+###  Education
+
+**Indian Institute of Information Technology, Sri City** (2023–2027)<br/>
+B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
+
+**Coursework:** Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks, OOP, Cloud Computing, Machine Learning, Data Mining, Compiler Design, System Design
+
+---
+
+###  Research Publication
 
 **Psychoacoustic Audio-in-Image Steganography via Spatial Latent Embedding**<br/>
 *Accepted at IEEE International Conference on Computer Vision and Machine Intelligence (CVMI 2026)*
 
 ---
 
-### 👨‍💻 About Me
+###  Featured Projects
 
-I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), building **full-stack systems** and **AI-powered products**. My work spans a B2B and B2C garment marketplace, a hybrid book recommendation engine and an LLM-driven insurance claim system, with a focus on performance, reliability and explainable results.
-
-**Open to:** Software Engineering Internships · AI/ML Engineering Roles · Full Stack Development · Research Collaborations
-
----
-
-### 🚀 Featured Projects
-
-#### 🛍️ SustainSwap-SwiftMart: B2B and B2C Garment Marketplace
+####  SustainSwap-SwiftMart: B2B and B2C Garment Marketplace
 
 [**GitHub**](https://github.com/RuchithPraharshaBandaru/SustainSwap--SwiftMart) · [**Live Demo**](https://sustain-swap-swift-mart.vercel.app)
 
@@ -46,7 +54,7 @@ I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), buildin
 
 ![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white) ![Redis](https://img.shields.io/badge/Redis-6D28D9?style=flat-square&logo=redis&logoColor=white) ![BullMQ](https://img.shields.io/badge/BullMQ-6D28D9?style=flat-square) ![Stripe](https://img.shields.io/badge/Stripe-6D28D9?style=flat-square&logo=stripe&logoColor=white) ![Docker](https://img.shields.io/badge/Docker-6D28D9?style=flat-square&logo=docker&logoColor=white)
 
-#### 📚 StoryNest: AI-Powered Hybrid Book Recommendation Engine
+####  StoryNest: AI-Powered Hybrid Book Recommendation Engine
 
 [**GitHub**](https://github.com/RuchithPraharshaBandaru/storynest-book-recommendation-system) · [**Live Demo**](https://storynest-curatedbooks.vercel.app/)
 
@@ -57,7 +65,7 @@ I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), buildin
 
 ![React](https://img.shields.io/badge/React-6D28D9?style=flat-square&logo=react&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-6D28D9?style=flat-square&logo=nodedotjs&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-6D28D9?style=flat-square&logo=fastapi&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-6D28D9?style=flat-square&logo=mongodb&logoColor=white) ![FAISS](https://img.shields.io/badge/FAISS-6D28D9?style=flat-square) ![ONNX](https://img.shields.io/badge/ONNX-6D28D9?style=flat-square&logo=onnx&logoColor=white) ![Gemini](https://img.shields.io/badge/Gemini-6D28D9?style=flat-square&logo=googlegemini&logoColor=white)
 
-#### 🏥 AutoClaim AI: Insurance Claim Automation System
+####  AutoClaim AI: Insurance Claim Automation System
 
 [**GitHub**](https://github.com/RuchithPraharshaBandaru/AutoClaim-AI-Insurance-Automation-System) · [**Live Demo**](https://autoclaim-ai-insurance-automation-system.vercel.app/)
 
@@ -70,7 +78,7 @@ I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), buildin
 
 ---
 
-### 🛠️ Tech Stack
+###  Tech Stack
 
 **Languages**<br/>
 <img src="https://skillicons.dev/icons?i=java,py,c,cpp,js" alt="Java, Python, C, C++, JavaScript" />
@@ -89,7 +97,7 @@ I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), buildin
 
 ---
 
-### 🤖 AI / ML Expertise
+###  AI / ML Skills
 
 | Domain | Details |
 |---|---|
@@ -110,15 +118,6 @@ I'm a Computer Science undergraduate at **IIIT Sri City** (2023–2027), buildin
 
 ---
 
-### 🎓 Education
-
-**Indian Institute of Information Technology, Sri City** (2023–2027)<br/>
-B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
-
-**Coursework:** Data Structures and Algorithms, Operating Systems, DBMS, Computer Networks, OOP, Cloud Computing, Machine Learning, Data Mining, Compiler Design, System Design
-
----
-
 ### 📊 GitHub Analytics
 
 <div align="center">
@@ -126,7 +125,6 @@ B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
 <img src="./profile/stats.svg" alt="GitHub stats" width="49%"/>
 <img src="./profile/streak.svg" alt="GitHub streak" width="49%"/>
 
-<img src="./profile/top-langs.svg" alt="Top languages" width="49%"/>
 
 </div>
 
