@@ -136,8 +136,6 @@ B.Tech in Computer Science and Engineering · CGPA 8.42 / 10
 
 <div align="center">
 
-*"Engineering isn't just about writing code — it's about building systems that scale, adapt, and endure."*
-
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=120&section=footer" width="100%"/>
 
 </div>
